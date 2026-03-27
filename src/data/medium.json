@@ -1,0 +1,356 @@
+{
+  "level": "medium",
+  "label": "שמות ודברים - Shemot & Devarim",
+  "verseSets": [
+    {
+      "id": "shemot-3-1-3",
+      "verses": [
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 3,
+          "verse": 1,
+          "fullText": "וּמֹשֶׁה הָיָה רֹעֶה אֶת צֹאן יִתְרוֹ חֹתְנוֹ כֹּהֵן מִדְיָן וַיִּנְהַג אֶת הַצֹּאן אַחַר הַמִּדְבָּר וַיָּבֹא אֶל הַר הָאֱלֹהִים חֹרֵבָה",
+          "words": [
+            { "word": "וּמֹשֶׁה", "syllables": ["וּ", "מֹ", "שֶׁה"], "translation": "And Moses" },
+            { "word": "הָיָה", "syllables": ["הָ", "יָה"], "translation": "was" },
+            { "word": "רֹעֶה", "syllables": ["רֹ", "עֶה"], "translation": "shepherding" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "צֹאן", "syllables": ["צֹאן"], "translation": "the flock of" },
+            { "word": "יִתְרוֹ", "syllables": ["יִתְ", "רוֹ"], "translation": "Jethro" },
+            { "word": "חֹתְנוֹ", "syllables": ["חֹ", "תְ", "נוֹ"], "translation": "his father-in-law" },
+            { "word": "כֹּהֵן", "syllables": ["כֹּ", "הֵן"], "translation": "the priest of" },
+            { "word": "מִדְיָן", "syllables": ["מִדְ", "יָן"], "translation": "Midian" },
+            { "word": "וַיִּנְהַג", "syllables": ["וַ", "יִּנְ", "הַג"], "translation": "and he led" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "הַצֹּאן", "syllables": ["הַ", "צֹּאן"], "translation": "the flock" },
+            { "word": "אַחַר", "syllables": ["אַ", "חַר"], "translation": "to the far side of" },
+            { "word": "הַמִּדְבָּר", "syllables": ["הַמִּדְ", "בָּר"], "translation": "the wilderness" },
+            { "word": "וַיָּבֹא", "syllables": ["וַ", "יָּ", "בֹא"], "translation": "and he came" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "הַר", "syllables": ["הַר"], "translation": "the mountain of" },
+            { "word": "הָאֱלֹהִים", "syllables": ["הָאֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "חֹרֵבָה", "syllables": ["חֹ", "רֵ", "בָה"], "translation": "Horeb" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 3,
+          "verse": 2,
+          "fullText": "וַיֵּרָא מַלְאַךְ יְהוָה אֵלָיו בְּלַבַּת אֵשׁ מִתּוֹךְ הַסְּנֶה וַיַּרְא וְהִנֵּה הַסְּנֶה בֹּעֵר בָּאֵשׁ וְהַסְּנֶה אֵינֶנּוּ אֻכָּל",
+          "words": [
+            { "word": "וַיֵּרָא", "syllables": ["וַ", "יֵּ", "רָא"], "translation": "And appeared" },
+            { "word": "מַלְאַךְ", "syllables": ["מַלְ", "אַךְ"], "translation": "an angel of" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֵלָיו", "syllables": ["אֵ", "לָיו"], "translation": "to him" },
+            { "word": "בְּלַבַּת", "syllables": ["בְּ", "לַ", "בַּת"], "translation": "in a flame of" },
+            { "word": "אֵשׁ", "syllables": ["אֵשׁ"], "translation": "fire" },
+            { "word": "מִתּוֹךְ", "syllables": ["מִ", "תּוֹךְ"], "translation": "from within" },
+            { "word": "הַסְּנֶה", "syllables": ["הַסְּ", "נֶה"], "translation": "the bush" },
+            { "word": "וַיַּרְא", "syllables": ["וַ", "יַּרְא"], "translation": "and he saw" },
+            { "word": "וְהִנֵּה", "syllables": ["וְ", "הִנֵּה"], "translation": "and behold" },
+            { "word": "הַסְּנֶה", "syllables": ["הַסְּ", "נֶה"], "translation": "the bush" },
+            { "word": "בֹּעֵר", "syllables": ["בֹּ", "עֵר"], "translation": "was burning" },
+            { "word": "בָּאֵשׁ", "syllables": ["בָּ", "אֵשׁ"], "translation": "in fire" },
+            { "word": "וְהַסְּנֶה", "syllables": ["וְ", "הַסְּ", "נֶה"], "translation": "but the bush" },
+            { "word": "אֵינֶנּוּ", "syllables": ["אֵי", "נֶנּוּ"], "translation": "was not" },
+            { "word": "אֻכָּל", "syllables": ["אֻ", "כָּל"], "translation": "consumed" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 3,
+          "verse": 3,
+          "fullText": "וַיֹּאמֶר מֹשֶׁה אָסֻרָה נָּא וְאֶרְאֶה אֶת הַמַּרְאֶה הַגָּדֹל הַזֶּה מַדּוּעַ לֹא יִבְעַר הַסְּנֶה",
+          "words": [
+            { "word": "וַיֹּאמֶר", "syllables": ["וַ", "יֹּא", "מֶר"], "translation": "And said" },
+            { "word": "מֹשֶׁה", "syllables": ["מֹ", "שֶׁה"], "translation": "Moses" },
+            { "word": "אָסֻרָה", "syllables": ["אָ", "סֻ", "רָה"], "translation": "Let me turn aside" },
+            { "word": "נָּא", "syllables": ["נָּא"], "translation": "please" },
+            { "word": "וְאֶרְאֶה", "syllables": ["וְ", "אֶרְ", "אֶה"], "translation": "and see" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "הַמַּרְאֶה", "syllables": ["הַמַּרְ", "אֶה"], "translation": "this sight" },
+            { "word": "הַגָּדֹל", "syllables": ["הַגָּ", "דֹל"], "translation": "great" },
+            { "word": "הַזֶּה", "syllables": ["הַ", "זֶּה"], "translation": "this" },
+            { "word": "מַדּוּעַ", "syllables": ["מַ", "דּוּ", "עַ"], "translation": "why" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "does not" },
+            { "word": "יִבְעַר", "syllables": ["יִבְ", "עַר"], "translation": "burn up" },
+            { "word": "הַסְּנֶה", "syllables": ["הַסְּ", "נֶה"], "translation": "the bush" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shemot-14-21-23",
+      "verses": [
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 14,
+          "verse": 21,
+          "fullText": "וַיֵּט מֹשֶׁה אֶת יָדוֹ עַל הַיָּם וַיּוֹלֶךְ יְהוָה אֶת הַיָּם בְּרוּחַ קָדִים עַזָּה כָּל הַלַּיְלָה וַיָּשֶׂם אֶת הַיָּם לֶחָרָבָה וַיִּבָּקְעוּ הַמָּיִם",
+          "words": [
+            { "word": "וַיֵּט", "syllables": ["וַ", "יֵּט"], "translation": "And stretched out" },
+            { "word": "מֹשֶׁה", "syllables": ["מֹ", "שֶׁה"], "translation": "Moses" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "יָדוֹ", "syllables": ["יָ", "דוֹ"], "translation": "his hand" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "over" },
+            { "word": "הַיָּם", "syllables": ["הַ", "יָּם"], "translation": "the sea" },
+            { "word": "וַיּוֹלֶךְ", "syllables": ["וַ", "יּוֹ", "לֶךְ"], "translation": "and drove back" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "הַיָּם", "syllables": ["הַ", "יָּם"], "translation": "the sea" },
+            { "word": "בְּרוּחַ", "syllables": ["בְּ", "רוּ", "חַ"], "translation": "with a wind" },
+            { "word": "קָדִים", "syllables": ["קָ", "דִים"], "translation": "east" },
+            { "word": "עַזָּה", "syllables": ["עַ", "זָּה"], "translation": "strong" },
+            { "word": "כָּל", "syllables": ["כָּל"], "translation": "all" },
+            { "word": "הַלַּיְלָה", "syllables": ["הַ", "לַּיְ", "לָה"], "translation": "the night" },
+            { "word": "וַיָּשֶׂם", "syllables": ["וַ", "יָּ", "שֶׂם"], "translation": "and he made" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "הַיָּם", "syllables": ["הַ", "יָּם"], "translation": "the sea" },
+            { "word": "לֶחָרָבָה", "syllables": ["לֶ", "חָ", "רָ", "בָה"], "translation": "into dry land" },
+            { "word": "וַיִּבָּקְעוּ", "syllables": ["וַ", "יִּבָּ", "קְעוּ"], "translation": "and were split" },
+            { "word": "הַמָּיִם", "syllables": ["הַמָּ", "יִם"], "translation": "the waters" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 14,
+          "verse": 22,
+          "fullText": "וַיָּבֹאוּ בְנֵי יִשְׂרָאֵל בְּתוֹךְ הַיָּם בַּיַּבָּשָׁה וְהַמַּיִם לָהֶם חוֹמָה מִימִינָם וּמִשְּׂמֹאלָם",
+          "words": [
+            { "word": "וַיָּבֹאוּ", "syllables": ["וַ", "יָּ", "בֹ", "אוּ"], "translation": "And came" },
+            { "word": "בְנֵי", "syllables": ["בְ", "נֵי"], "translation": "the children of" },
+            { "word": "יִשְׂרָאֵל", "syllables": ["יִשְׂ", "רָ", "אֵל"], "translation": "Israel" },
+            { "word": "בְּתוֹךְ", "syllables": ["בְּ", "תוֹךְ"], "translation": "into the midst of" },
+            { "word": "הַיָּם", "syllables": ["הַ", "יָּם"], "translation": "the sea" },
+            { "word": "בַּיַּבָּשָׁה", "syllables": ["בַּ", "יַּ", "בָּ", "שָׁה"], "translation": "on dry ground" },
+            { "word": "וְהַמַּיִם", "syllables": ["וְהַ", "מַ", "יִם"], "translation": "and the water" },
+            { "word": "לָהֶם", "syllables": ["לָ", "הֶם"], "translation": "was for them" },
+            { "word": "חוֹמָה", "syllables": ["חוֹ", "מָה"], "translation": "a wall" },
+            { "word": "מִימִינָם", "syllables": ["מִי", "מִי", "נָם"], "translation": "on their right" },
+            { "word": "וּמִשְּׂמֹאלָם", "syllables": ["וּ", "מִשְּׂ", "מֹא", "לָם"], "translation": "and on their left" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 14,
+          "verse": 23,
+          "fullText": "וַיִּרְדְּפוּ מִצְרַיִם וַיָּבֹאוּ אַחֲרֵיהֶם כֹּל סוּס פַּרְעֹה רִכְבּוֹ וּפָרָשָׁיו אֶל תּוֹךְ הַיָּם",
+          "words": [
+            { "word": "וַיִּרְדְּפוּ", "syllables": ["וַ", "יִּרְ", "דְּ", "פוּ"], "translation": "And pursued" },
+            { "word": "מִצְרַיִם", "syllables": ["מִצְ", "רַ", "יִם"], "translation": "Egypt" },
+            { "word": "וַיָּבֹאוּ", "syllables": ["וַ", "יָּ", "בֹ", "אוּ"], "translation": "and came" },
+            { "word": "אַחֲרֵיהֶם", "syllables": ["אַחֲ", "רֵי", "הֶם"], "translation": "after them" },
+            { "word": "כֹּל", "syllables": ["כֹּל"], "translation": "all" },
+            { "word": "סוּס", "syllables": ["סוּס"], "translation": "the horses of" },
+            { "word": "פַּרְעֹה", "syllables": ["פַּרְ", "עֹה"], "translation": "Pharaoh" },
+            { "word": "רִכְבּוֹ", "syllables": ["רִכְ", "בּוֹ"], "translation": "his chariots" },
+            { "word": "וּפָרָשָׁיו", "syllables": ["וּ", "פָ", "רָ", "שָׁיו"], "translation": "and his horsemen" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "into" },
+            { "word": "תּוֹךְ", "syllables": ["תּוֹךְ"], "translation": "the midst of" },
+            { "word": "הַיָּם", "syllables": ["הַ", "יָּם"], "translation": "the sea" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devarim-6-4-6",
+      "verses": [
+        {
+          "book": "דברים",
+          "bookEn": "Deuteronomy",
+          "chapter": 6,
+          "verse": 4,
+          "fullText": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+          "words": [
+            { "word": "שְׁמַע", "syllables": ["שְׁ", "מַע"], "translation": "Hear" },
+            { "word": "יִשְׂרָאֵל", "syllables": ["יִשְׂ", "רָ", "אֵל"], "translation": "Israel" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֱלֹהֵינוּ", "syllables": ["אֱ", "לֹ", "הֵי", "נוּ"], "translation": "our God" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֶחָד", "syllables": ["אֶ", "חָד"], "translation": "is one" }
+          ]
+        },
+        {
+          "book": "דברים",
+          "bookEn": "Deuteronomy",
+          "chapter": 6,
+          "verse": 5,
+          "fullText": "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ וּבְכָל מְאֹדֶךָ",
+          "words": [
+            { "word": "וְאָהַבְתָּ", "syllables": ["וְ", "אָ", "הַבְ", "תָּ"], "translation": "And you shall love" },
+            { "word": "אֵת", "syllables": ["אֵת"], "translation": "(object marker)" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֱלֹהֶיךָ", "syllables": ["אֱ", "לֹ", "הֶי", "ךָ"], "translation": "your God" },
+            { "word": "בְּכָל", "syllables": ["בְּ", "כָל"], "translation": "with all" },
+            { "word": "לְבָבְךָ", "syllables": ["לְ", "בָבְ", "ךָ"], "translation": "your heart" },
+            { "word": "וּבְכָל", "syllables": ["וּבְ", "כָל"], "translation": "and with all" },
+            { "word": "נַפְשְׁךָ", "syllables": ["נַפְ", "שְׁךָ"], "translation": "your soul" },
+            { "word": "וּבְכָל", "syllables": ["וּבְ", "כָל"], "translation": "and with all" },
+            { "word": "מְאֹדֶךָ", "syllables": ["מְ", "אֹ", "דֶ", "ךָ"], "translation": "your might" }
+          ]
+        },
+        {
+          "book": "דברים",
+          "bookEn": "Deuteronomy",
+          "chapter": 6,
+          "verse": 6,
+          "fullText": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל לְבָבֶךָ",
+          "words": [
+            { "word": "וְהָיוּ", "syllables": ["וְ", "הָ", "יוּ"], "translation": "And shall be" },
+            { "word": "הַדְּבָרִים", "syllables": ["הַדְּ", "בָ", "רִים"], "translation": "the words" },
+            { "word": "הָאֵלֶּה", "syllables": ["הָ", "אֵ", "לֶּה"], "translation": "these" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "which" },
+            { "word": "אָנֹכִי", "syllables": ["אָ", "נֹ", "כִי"], "translation": "I" },
+            { "word": "מְצַוְּךָ", "syllables": ["מְ", "צַוְּ", "ךָ"], "translation": "command you" },
+            { "word": "הַיּוֹם", "syllables": ["הַ", "יּוֹם"], "translation": "today" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "upon" },
+            { "word": "לְבָבֶךָ", "syllables": ["לְ", "בָ", "בֶ", "ךָ"], "translation": "your heart" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shemot-20-1-3",
+      "verses": [
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 20,
+          "verse": 1,
+          "fullText": "וַיְדַבֵּר אֱלֹהִים אֵת כָּל הַדְּבָרִים הָאֵלֶּה לֵאמֹר",
+          "words": [
+            { "word": "וַיְדַבֵּר", "syllables": ["וַיְ", "דַ", "בֵּר"], "translation": "And spoke" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "אֵת", "syllables": ["אֵת"], "translation": "(object marker)" },
+            { "word": "כָּל", "syllables": ["כָּל"], "translation": "all" },
+            { "word": "הַדְּבָרִים", "syllables": ["הַדְּ", "בָ", "רִים"], "translation": "the words" },
+            { "word": "הָאֵלֶּה", "syllables": ["הָ", "אֵ", "לֶּה"], "translation": "these" },
+            { "word": "לֵאמֹר", "syllables": ["לֵא", "מֹר"], "translation": "saying" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 20,
+          "verse": 2,
+          "fullText": "אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים",
+          "words": [
+            { "word": "אָנֹכִי", "syllables": ["אָ", "נֹ", "כִי"], "translation": "I am" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֱלֹהֶיךָ", "syllables": ["אֱ", "לֹ", "הֶי", "ךָ"], "translation": "your God" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "who" },
+            { "word": "הוֹצֵאתִיךָ", "syllables": ["הוֹ", "צֵא", "תִי", "ךָ"], "translation": "brought you out" },
+            { "word": "מֵאֶרֶץ", "syllables": ["מֵ", "אֶ", "רֶץ"], "translation": "from the land of" },
+            { "word": "מִצְרַיִם", "syllables": ["מִצְ", "רַ", "יִם"], "translation": "Egypt" },
+            { "word": "מִבֵּית", "syllables": ["מִ", "בֵּית"], "translation": "from the house of" },
+            { "word": "עֲבָדִים", "syllables": ["עֲ", "בָ", "דִים"], "translation": "slavery" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 20,
+          "verse": 3,
+          "fullText": "לֹא יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל פָּנָי",
+          "words": [
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "You shall not" },
+            { "word": "יִהְיֶה", "syllables": ["יִהְ", "יֶה"], "translation": "have" },
+            { "word": "לְךָ", "syllables": ["לְךָ"], "translation": "for yourself" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "gods" },
+            { "word": "אֲחֵרִים", "syllables": ["אֲ", "חֵ", "רִים"], "translation": "other" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "before" },
+            { "word": "פָּנָי", "syllables": ["פָּ", "נָי"], "translation": "My face" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shemot-19-16-18",
+      "verses": [
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 19,
+          "verse": 16,
+          "fullText": "וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיֹת הַבֹּקֶר וַיְהִי קֹלֹת וּבְרָקִים וְעָנָן כָּבֵד עַל הָהָר וְקֹל שֹׁפָר חָזָק מְאֹד וַיֶּחֱרַד כָּל הָעָם אֲשֶׁר בַּמַּחֲנֶה",
+          "words": [
+            { "word": "וַיְהִי", "syllables": ["וַיְ", "הִי"], "translation": "And it was" },
+            { "word": "בַיּוֹם", "syllables": ["בַ", "יּוֹם"], "translation": "on the day" },
+            { "word": "הַשְּׁלִישִׁי", "syllables": ["הַשְּׁ", "לִי", "שִׁי"], "translation": "the third" },
+            { "word": "בִּהְיֹת", "syllables": ["בִּהְ", "יֹת"], "translation": "when it was" },
+            { "word": "הַבֹּקֶר", "syllables": ["הַ", "בֹּ", "קֶר"], "translation": "morning" },
+            { "word": "וַיְהִי", "syllables": ["וַיְ", "הִי"], "translation": "there were" },
+            { "word": "קֹלֹת", "syllables": ["קֹ", "לֹת"], "translation": "thunder" },
+            { "word": "וּבְרָקִים", "syllables": ["וּבְ", "רָ", "קִים"], "translation": "and lightning" },
+            { "word": "וְעָנָן", "syllables": ["וְ", "עָ", "נָן"], "translation": "and a cloud" },
+            { "word": "כָּבֵד", "syllables": ["כָּ", "בֵד"], "translation": "heavy" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "upon" },
+            { "word": "הָהָר", "syllables": ["הָ", "הָר"], "translation": "the mountain" },
+            { "word": "וְקֹל", "syllables": ["וְ", "קֹל"], "translation": "and the sound of" },
+            { "word": "שֹׁפָר", "syllables": ["שֹׁ", "פָר"], "translation": "a shofar" },
+            { "word": "חָזָק", "syllables": ["חָ", "זָק"], "translation": "very strong" },
+            { "word": "מְאֹד", "syllables": ["מְ", "אֹד"], "translation": "very" },
+            { "word": "וַיֶּחֱרַד", "syllables": ["וַ", "יֶּ", "חֱ", "רַד"], "translation": "and trembled" },
+            { "word": "כָּל", "syllables": ["כָּל"], "translation": "all" },
+            { "word": "הָעָם", "syllables": ["הָ", "עָם"], "translation": "the people" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "who were" },
+            { "word": "בַּמַּחֲנֶה", "syllables": ["בַּ", "מַּ", "חֲ", "נֶה"], "translation": "in the camp" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 19,
+          "verse": 17,
+          "fullText": "וַיּוֹצֵא מֹשֶׁה אֶת הָעָם לִקְרַאת הָאֱלֹהִים מִן הַמַּחֲנֶה וַיִּתְיַצְּבוּ בְּתַחְתִּית הָהָר",
+          "words": [
+            { "word": "וַיּוֹצֵא", "syllables": ["וַ", "יּוֹ", "צֵא"], "translation": "And brought out" },
+            { "word": "מֹשֶׁה", "syllables": ["מֹ", "שֶׁה"], "translation": "Moses" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "הָעָם", "syllables": ["הָ", "עָם"], "translation": "the people" },
+            { "word": "לִקְרַאת", "syllables": ["לִקְ", "רַאת"], "translation": "to meet" },
+            { "word": "הָאֱלֹהִים", "syllables": ["הָאֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "מִן", "syllables": ["מִן"], "translation": "from" },
+            { "word": "הַמַּחֲנֶה", "syllables": ["הַ", "מַּ", "חֲ", "נֶה"], "translation": "the camp" },
+            { "word": "וַיִּתְיַצְּבוּ", "syllables": ["וַ", "יִּתְ", "יַצְּ", "בוּ"], "translation": "and they stood" },
+            { "word": "בְּתַחְתִּית", "syllables": ["בְּ", "תַחְ", "תִּית"], "translation": "at the base of" },
+            { "word": "הָהָר", "syllables": ["הָ", "הָר"], "translation": "the mountain" }
+          ]
+        },
+        {
+          "book": "שמות",
+          "bookEn": "Exodus",
+          "chapter": 19,
+          "verse": 18,
+          "fullText": "וְהַר סִינַי עָשַׁן כֻּלּוֹ מִפְּנֵי אֲשֶׁר יָרַד עָלָיו יְהוָה בָּאֵשׁ וַיַּעַל עֲשָׁנוֹ כְּעֶשֶׁן הַכִּבְשָׁן וַיֶּחֱרַד כָּל הָהָר מְאֹד",
+          "words": [
+            { "word": "וְהַר", "syllables": ["וְ", "הַר"], "translation": "And Mount" },
+            { "word": "סִינַי", "syllables": ["סִי", "נַי"], "translation": "Sinai" },
+            { "word": "עָשַׁן", "syllables": ["עָ", "שַׁן"], "translation": "smoked" },
+            { "word": "כֻּלּוֹ", "syllables": ["כֻּ", "לּוֹ"], "translation": "all of it" },
+            { "word": "מִפְּנֵי", "syllables": ["מִפְּ", "נֵי"], "translation": "because" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "that" },
+            { "word": "יָרַד", "syllables": ["יָ", "רַד"], "translation": "descended" },
+            { "word": "עָלָיו", "syllables": ["עָ", "לָיו"], "translation": "upon it" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "בָּאֵשׁ", "syllables": ["בָּ", "אֵשׁ"], "translation": "in fire" },
+            { "word": "וַיַּעַל", "syllables": ["וַ", "יַּ", "עַל"], "translation": "and ascended" },
+            { "word": "עֲשָׁנוֹ", "syllables": ["עֲ", "שָׁ", "נוֹ"], "translation": "its smoke" },
+            { "word": "כְּעֶשֶׁן", "syllables": ["כְּ", "עֶ", "שֶׁן"], "translation": "like the smoke of" },
+            { "word": "הַכִּבְשָׁן", "syllables": ["הַ", "כִּבְ", "שָׁן"], "translation": "a furnace" },
+            { "word": "וַיֶּחֱרַד", "syllables": ["וַ", "יֶּ", "חֱ", "רַד"], "translation": "and trembled" },
+            { "word": "כָּל", "syllables": ["כָּל"], "translation": "all" },
+            { "word": "הָהָר", "syllables": ["הָ", "הָר"], "translation": "the mountain" },
+            { "word": "מְאֹד", "syllables": ["מְ", "אֹד"], "translation": "greatly" }
+          ]
+        }
+      ]
+    }
+  ]
+}

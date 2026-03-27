@@ -1,0 +1,316 @@
+{
+  "level": "hard",
+  "label": "תהלים וויקרא - Tehillim & Vayikra",
+  "verseSets": [
+    {
+      "id": "tehillim-23-1-3",
+      "verses": [
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 23,
+          "verse": 1,
+          "fullText": "מִזְמוֹר לְדָוִד יְהוָה רֹעִי לֹא אֶחְסָר",
+          "words": [
+            { "word": "מִזְמוֹר", "syllables": ["מִזְ", "מוֹר"], "translation": "A psalm" },
+            { "word": "לְדָוִד", "syllables": ["לְ", "דָ", "וִד"], "translation": "of David" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "The LORD" },
+            { "word": "רֹעִי", "syllables": ["רֹ", "עִי"], "translation": "is my shepherd" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "not" },
+            { "word": "אֶחְסָר", "syllables": ["אֶחְ", "סָר"], "translation": "shall I want" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 23,
+          "verse": 2,
+          "fullText": "בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל מֵי מְנֻחוֹת יְנַהֲלֵנִי",
+          "words": [
+            { "word": "בִּנְאוֹת", "syllables": ["בִּנְ", "אוֹת"], "translation": "In pastures of" },
+            { "word": "דֶּשֶׁא", "syllables": ["דֶּ", "שֶׁא"], "translation": "green" },
+            { "word": "יַרְבִּיצֵנִי", "syllables": ["יַרְ", "בִּי", "צֵ", "נִי"], "translation": "He makes me lie down" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "beside" },
+            { "word": "מֵי", "syllables": ["מֵי"], "translation": "waters of" },
+            { "word": "מְנֻחוֹת", "syllables": ["מְ", "נֻ", "חוֹת"], "translation": "rest" },
+            { "word": "יְנַהֲלֵנִי", "syllables": ["יְ", "נַ", "הֲ", "לֵ", "נִי"], "translation": "He leads me" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 23,
+          "verse": 3,
+          "fullText": "נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי צֶדֶק לְמַעַן שְׁמוֹ",
+          "words": [
+            { "word": "נַפְשִׁי", "syllables": ["נַפְ", "שִׁי"], "translation": "My soul" },
+            { "word": "יְשׁוֹבֵב", "syllables": ["יְ", "שׁוֹ", "בֵב"], "translation": "He restores" },
+            { "word": "יַנְחֵנִי", "syllables": ["יַנְ", "חֵ", "נִי"], "translation": "He leads me" },
+            { "word": "בְמַעְגְּלֵי", "syllables": ["בְ", "מַעְ", "גְּ", "לֵי"], "translation": "in paths of" },
+            { "word": "צֶדֶק", "syllables": ["צֶ", "דֶק"], "translation": "righteousness" },
+            { "word": "לְמַעַן", "syllables": ["לְ", "מַ", "עַן"], "translation": "for the sake of" },
+            { "word": "שְׁמוֹ", "syllables": ["שְׁ", "מוֹ"], "translation": "His name" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tehillim-27-1-3",
+      "verses": [
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 27,
+          "verse": 1,
+          "fullText": "לְדָוִד יְהוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהוָה מָעוֹז חַיַּי מִמִּי אֶפְחָד",
+          "words": [
+            { "word": "לְדָוִד", "syllables": ["לְ", "דָ", "וִד"], "translation": "Of David" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "The LORD" },
+            { "word": "אוֹרִי", "syllables": ["אוֹ", "רִי"], "translation": "is my light" },
+            { "word": "וְיִשְׁעִי", "syllables": ["וְ", "יִשְׁ", "עִי"], "translation": "and my salvation" },
+            { "word": "מִמִּי", "syllables": ["מִ", "מִּי"], "translation": "whom" },
+            { "word": "אִירָא", "syllables": ["אִי", "רָא"], "translation": "shall I fear" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "The LORD" },
+            { "word": "מָעוֹז", "syllables": ["מָ", "עוֹז"], "translation": "is the stronghold of" },
+            { "word": "חַיַּי", "syllables": ["חַ", "יַּי"], "translation": "my life" },
+            { "word": "מִמִּי", "syllables": ["מִ", "מִּי"], "translation": "of whom" },
+            { "word": "אֶפְחָד", "syllables": ["אֶפְ", "חָד"], "translation": "shall I be afraid" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 27,
+          "verse": 2,
+          "fullText": "בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת בְּשָׂרִי צָרַי וְאֹיְבַי לִי הֵמָּה כָשְׁלוּ וְנָפָלוּ",
+          "words": [
+            { "word": "בִּקְרֹב", "syllables": ["בִּקְ", "רֹב"], "translation": "When approach" },
+            { "word": "עָלַי", "syllables": ["עָ", "לַי"], "translation": "against me" },
+            { "word": "מְרֵעִים", "syllables": ["מְ", "רֵ", "עִים"], "translation": "evildoers" },
+            { "word": "לֶאֱכֹל", "syllables": ["לֶ", "אֱ", "כֹל"], "translation": "to devour" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "בְּשָׂרִי", "syllables": ["בְּ", "שָׂ", "רִי"], "translation": "my flesh" },
+            { "word": "צָרַי", "syllables": ["צָ", "רַי"], "translation": "my foes" },
+            { "word": "וְאֹיְבַי", "syllables": ["וְ", "אֹיְ", "בַי"], "translation": "and my enemies" },
+            { "word": "לִי", "syllables": ["לִי"], "translation": "against me" },
+            { "word": "הֵמָּה", "syllables": ["הֵ", "מָּה"], "translation": "they" },
+            { "word": "כָשְׁלוּ", "syllables": ["כָשְׁ", "לוּ"], "translation": "stumbled" },
+            { "word": "וְנָפָלוּ", "syllables": ["וְ", "נָ", "פָ", "לוּ"], "translation": "and fell" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 27,
+          "verse": 3,
+          "fullText": "אִם תַּחֲנֶה עָלַי מַחֲנֶה לֹא יִירָא לִבִּי אִם תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵחַ",
+          "words": [
+            { "word": "אִם", "syllables": ["אִם"], "translation": "If" },
+            { "word": "תַּחֲנֶה", "syllables": ["תַּ", "חֲ", "נֶה"], "translation": "encamp" },
+            { "word": "עָלַי", "syllables": ["עָ", "לַי"], "translation": "against me" },
+            { "word": "מַחֲנֶה", "syllables": ["מַ", "חֲ", "נֶה"], "translation": "an army" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "not" },
+            { "word": "יִירָא", "syllables": ["יִי", "רָא"], "translation": "shall fear" },
+            { "word": "לִבִּי", "syllables": ["לִ", "בִּי"], "translation": "my heart" },
+            { "word": "אִם", "syllables": ["אִם"], "translation": "if" },
+            { "word": "תָּקוּם", "syllables": ["תָּ", "קוּם"], "translation": "rise up" },
+            { "word": "עָלַי", "syllables": ["עָ", "לַי"], "translation": "against me" },
+            { "word": "מִלְחָמָה", "syllables": ["מִלְ", "חָ", "מָה"], "translation": "war" },
+            { "word": "בְּזֹאת", "syllables": ["בְּ", "זֹאת"], "translation": "in this" },
+            { "word": "אֲנִי", "syllables": ["אֲ", "נִי"], "translation": "I" },
+            { "word": "בוֹטֵחַ", "syllables": ["בוֹ", "טֵ", "חַ"], "translation": "trust" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tehillim-121-1-4",
+      "verses": [
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 121,
+          "verse": 1,
+          "fullText": "שִׁיר לַמַּעֲלוֹת אֶשָּׂא עֵינַי אֶל הֶהָרִים מֵאַיִן יָבֹא עֶזְרִי",
+          "words": [
+            { "word": "שִׁיר", "syllables": ["שִׁיר"], "translation": "A song" },
+            { "word": "לַמַּעֲלוֹת", "syllables": ["לַ", "מַּ", "עֲ", "לוֹת"], "translation": "of ascents" },
+            { "word": "אֶשָּׂא", "syllables": ["אֶ", "שָּׂא"], "translation": "I lift up" },
+            { "word": "עֵינַי", "syllables": ["עֵי", "נַי"], "translation": "my eyes" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "הֶהָרִים", "syllables": ["הֶ", "הָ", "רִים"], "translation": "the mountains" },
+            { "word": "מֵאַיִן", "syllables": ["מֵ", "אַ", "יִן"], "translation": "from where" },
+            { "word": "יָבֹא", "syllables": ["יָ", "בֹא"], "translation": "will come" },
+            { "word": "עֶזְרִי", "syllables": ["עֶזְ", "רִי"], "translation": "my help" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 121,
+          "verse": 2,
+          "fullText": "עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ",
+          "words": [
+            { "word": "עֶזְרִי", "syllables": ["עֶזְ", "רִי"], "translation": "My help" },
+            { "word": "מֵעִם", "syllables": ["מֵ", "עִם"], "translation": "comes from" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "עֹשֵׂה", "syllables": ["עֹ", "שֵׂה"], "translation": "the maker of" },
+            { "word": "שָׁמַיִם", "syllables": ["שָׁ", "מַ", "יִם"], "translation": "heaven" },
+            { "word": "וָאָרֶץ", "syllables": ["וָ", "אָ", "רֶץ"], "translation": "and earth" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 121,
+          "verse": 3,
+          "fullText": "אַל יִתֵּן לַמּוֹט רַגְלֶךָ אַל יָנוּם שֹׁמְרֶךָ",
+          "words": [
+            { "word": "אַל", "syllables": ["אַל"], "translation": "He will not" },
+            { "word": "יִתֵּן", "syllables": ["יִ", "תֵּן"], "translation": "let" },
+            { "word": "לַמּוֹט", "syllables": ["לַ", "מּוֹט"], "translation": "slip" },
+            { "word": "רַגְלֶךָ", "syllables": ["רַגְ", "לֶ", "ךָ"], "translation": "your foot" },
+            { "word": "אַל", "syllables": ["אַל"], "translation": "will not" },
+            { "word": "יָנוּם", "syllables": ["יָ", "נוּם"], "translation": "slumber" },
+            { "word": "שֹׁמְרֶךָ", "syllables": ["שֹׁמְ", "רֶ", "ךָ"], "translation": "your guardian" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vayikra-19-1-3",
+      "verses": [
+        {
+          "book": "ויקרא",
+          "bookEn": "Leviticus",
+          "chapter": 19,
+          "verse": 1,
+          "fullText": "וַיְדַבֵּר יְהוָה אֶל מֹשֶׁה לֵּאמֹר",
+          "words": [
+            { "word": "וַיְדַבֵּר", "syllables": ["וַיְ", "דַ", "בֵּר"], "translation": "And spoke" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "מֹשֶׁה", "syllables": ["מֹ", "שֶׁה"], "translation": "Moses" },
+            { "word": "לֵּאמֹר", "syllables": ["לֵּא", "מֹר"], "translation": "saying" }
+          ]
+        },
+        {
+          "book": "ויקרא",
+          "bookEn": "Leviticus",
+          "chapter": 19,
+          "verse": 2,
+          "fullText": "דַּבֵּר אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי יְהוָה אֱלֹהֵיכֶם",
+          "words": [
+            { "word": "דַּבֵּר", "syllables": ["דַּ", "בֵּר"], "translation": "Speak" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "כָּל", "syllables": ["כָּל"], "translation": "all" },
+            { "word": "עֲדַת", "syllables": ["עֲ", "דַת"], "translation": "the congregation of" },
+            { "word": "בְּנֵי", "syllables": ["בְּ", "נֵי"], "translation": "the children of" },
+            { "word": "יִשְׂרָאֵל", "syllables": ["יִשְׂ", "רָ", "אֵל"], "translation": "Israel" },
+            { "word": "וְאָמַרְתָּ", "syllables": ["וְ", "אָ", "מַרְ", "תָּ"], "translation": "and say" },
+            { "word": "אֲלֵהֶם", "syllables": ["אֲ", "לֵ", "הֶם"], "translation": "to them" },
+            { "word": "קְדֹשִׁים", "syllables": ["קְ", "דֹ", "שִׁים"], "translation": "holy" },
+            { "word": "תִּהְיוּ", "syllables": ["תִּהְ", "יוּ"], "translation": "you shall be" },
+            { "word": "כִּי", "syllables": ["כִּי"], "translation": "for" },
+            { "word": "קָדוֹשׁ", "syllables": ["קָ", "דוֹשׁ"], "translation": "holy" },
+            { "word": "אֲנִי", "syllables": ["אֲ", "נִי"], "translation": "am I" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֱלֹהֵיכֶם", "syllables": ["אֱ", "לֹ", "הֵי", "כֶם"], "translation": "your God" }
+          ]
+        },
+        {
+          "book": "ויקרא",
+          "bookEn": "Leviticus",
+          "chapter": 19,
+          "verse": 3,
+          "fullText": "אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ וְאֶת שַׁבְּתֹתַי תִּשְׁמֹרוּ אֲנִי יְהוָה אֱלֹהֵיכֶם",
+          "words": [
+            { "word": "אִישׁ", "syllables": ["אִישׁ"], "translation": "Each person" },
+            { "word": "אִמּוֹ", "syllables": ["אִ", "מּוֹ"], "translation": "his mother" },
+            { "word": "וְאָבִיו", "syllables": ["וְ", "אָ", "בִיו"], "translation": "and his father" },
+            { "word": "תִּירָאוּ", "syllables": ["תִּי", "רָ", "אוּ"], "translation": "you shall revere" },
+            { "word": "וְאֶת", "syllables": ["וְ", "אֶת"], "translation": "and (object marker)" },
+            { "word": "שַׁבְּתֹתַי", "syllables": ["שַׁ", "בְּ", "תֹ", "תַי"], "translation": "My Sabbaths" },
+            { "word": "תִּשְׁמֹרוּ", "syllables": ["תִּשְׁ", "מֹ", "רוּ"], "translation": "you shall keep" },
+            { "word": "אֲנִי", "syllables": ["אֲ", "נִי"], "translation": "I am" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֱלֹהֵיכֶם", "syllables": ["אֱ", "לֹ", "הֵי", "כֶם"], "translation": "your God" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tehillim-1-1-3",
+      "verses": [
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 1,
+          "verse": 1,
+          "fullText": "אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב",
+          "words": [
+            { "word": "אַשְׁרֵי", "syllables": ["אַשְׁ", "רֵי"], "translation": "Happy is" },
+            { "word": "הָאִישׁ", "syllables": ["הָ", "אִישׁ"], "translation": "the man" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "who" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "did not" },
+            { "word": "הָלַךְ", "syllables": ["הָ", "לַךְ"], "translation": "walk" },
+            { "word": "בַּעֲצַת", "syllables": ["בַּ", "עֲ", "צַת"], "translation": "in the counsel of" },
+            { "word": "רְשָׁעִים", "syllables": ["רְ", "שָׁ", "עִים"], "translation": "the wicked" },
+            { "word": "וּבְדֶרֶךְ", "syllables": ["וּבְ", "דֶ", "רֶךְ"], "translation": "and in the way of" },
+            { "word": "חַטָּאִים", "syllables": ["חַ", "טָּ", "אִים"], "translation": "sinners" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "did not" },
+            { "word": "עָמָד", "syllables": ["עָ", "מָד"], "translation": "stand" },
+            { "word": "וּבְמוֹשַׁב", "syllables": ["וּבְ", "מוֹ", "שַׁב"], "translation": "and in the seat of" },
+            { "word": "לֵצִים", "syllables": ["לֵ", "צִים"], "translation": "scoffers" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "did not" },
+            { "word": "יָשָׁב", "syllables": ["יָ", "שָׁב"], "translation": "sit" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 1,
+          "verse": 2,
+          "fullText": "כִּי אִם בְּתוֹרַת יְהוָה חֶפְצוֹ וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה",
+          "words": [
+            { "word": "כִּי", "syllables": ["כִּי"], "translation": "But" },
+            { "word": "אִם", "syllables": ["אִם"], "translation": "rather" },
+            { "word": "בְּתוֹרַת", "syllables": ["בְּ", "תוֹ", "רַת"], "translation": "in the Torah of" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "חֶפְצוֹ", "syllables": ["חֶפְ", "צוֹ"], "translation": "is his delight" },
+            { "word": "וּבְתוֹרָתוֹ", "syllables": ["וּבְ", "תוֹ", "רָ", "תוֹ"], "translation": "and in His Torah" },
+            { "word": "יֶהְגֶּה", "syllables": ["יֶהְ", "גֶּה"], "translation": "he meditates" },
+            { "word": "יוֹמָם", "syllables": ["יוֹ", "מָם"], "translation": "day" },
+            { "word": "וָלָיְלָה", "syllables": ["וָ", "לָיְ", "לָה"], "translation": "and night" }
+          ]
+        },
+        {
+          "book": "תהלים",
+          "bookEn": "Psalms",
+          "chapter": 1,
+          "verse": 3,
+          "fullText": "וְהָיָה כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ וְעָלֵהוּ לֹא יִבּוֹל וְכֹל אֲשֶׁר יַעֲשֶׂה יַצְלִיחַ",
+          "words": [
+            { "word": "וְהָיָה", "syllables": ["וְ", "הָ", "יָה"], "translation": "And he shall be" },
+            { "word": "כְּעֵץ", "syllables": ["כְּ", "עֵץ"], "translation": "like a tree" },
+            { "word": "שָׁתוּל", "syllables": ["שָׁ", "תוּל"], "translation": "planted" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "by" },
+            { "word": "פַּלְגֵי", "syllables": ["פַּלְ", "גֵי"], "translation": "streams of" },
+            { "word": "מָיִם", "syllables": ["מָ", "יִם"], "translation": "water" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "that" },
+            { "word": "פִּרְיוֹ", "syllables": ["פִּרְ", "יוֹ"], "translation": "its fruit" },
+            { "word": "יִתֵּן", "syllables": ["יִ", "תֵּן"], "translation": "yields" },
+            { "word": "בְּעִתּוֹ", "syllables": ["בְּ", "עִ", "תּוֹ"], "translation": "in its season" },
+            { "word": "וְעָלֵהוּ", "syllables": ["וְ", "עָ", "לֵ", "הוּ"], "translation": "and its leaf" },
+            { "word": "לֹא", "syllables": ["לֹא"], "translation": "does not" },
+            { "word": "יִבּוֹל", "syllables": ["יִ", "בּוֹל"], "translation": "wither" },
+            { "word": "וְכֹל", "syllables": ["וְ", "כֹל"], "translation": "and all" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "that" },
+            { "word": "יַעֲשֶׂה", "syllables": ["יַעֲ", "שֶׂה"], "translation": "he does" },
+            { "word": "יַצְלִיחַ", "syllables": ["יַצְ", "לִי", "חַ"], "translation": "prospers" }
+          ]
+        }
+      ]
+    }
+  ]
+}

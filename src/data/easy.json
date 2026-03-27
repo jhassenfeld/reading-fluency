@@ -1,0 +1,335 @@
+{
+  "level": "easy",
+  "label": "בראשית - Bereishit",
+  "verseSets": [
+    {
+      "id": "bereishit-1-1-3",
+      "verses": [
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 1,
+          "verse": 1,
+          "fullText": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+          "words": [
+            { "word": "בְּרֵאשִׁית", "syllables": ["בְּרֵא", "שִׁית"], "translation": "In the beginning" },
+            { "word": "בָּרָא", "syllables": ["בָּ", "רָא"], "translation": "created" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "אֵת", "syllables": ["אֵת"], "translation": "(object marker)" },
+            { "word": "הַשָּׁמַיִם", "syllables": ["הַשָּׁ", "מַ", "יִם"], "translation": "the heavens" },
+            { "word": "וְאֵת", "syllables": ["וְ", "אֵת"], "translation": "and (object marker)" },
+            { "word": "הָאָרֶץ", "syllables": ["הָ", "אָ", "רֶץ"], "translation": "the earth" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 1,
+          "verse": 2,
+          "fullText": "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל פְּנֵי הַמָּיִם",
+          "words": [
+            { "word": "וְהָאָרֶץ", "syllables": ["וְהָ", "אָ", "רֶץ"], "translation": "And the earth" },
+            { "word": "הָיְתָה", "syllables": ["הָיְ", "תָה"], "translation": "was" },
+            { "word": "תֹהוּ", "syllables": ["תֹ", "הוּ"], "translation": "formless" },
+            { "word": "וָבֹהוּ", "syllables": ["וָ", "בֹ", "הוּ"], "translation": "and void" },
+            { "word": "וְחֹשֶׁךְ", "syllables": ["וְ", "חֹ", "שֶׁךְ"], "translation": "and darkness" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "upon" },
+            { "word": "פְּנֵי", "syllables": ["פְּ", "נֵי"], "translation": "the face of" },
+            { "word": "תְהוֹם", "syllables": ["תְ", "הוֹם"], "translation": "the deep" },
+            { "word": "וְרוּחַ", "syllables": ["וְ", "רוּ", "חַ"], "translation": "and the spirit of" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "מְרַחֶפֶת", "syllables": ["מְ", "רַ", "חֶ", "פֶת"], "translation": "was hovering" },
+            { "word": "עַל", "syllables": ["עַל"], "translation": "over" },
+            { "word": "פְּנֵי", "syllables": ["פְּ", "נֵי"], "translation": "the face of" },
+            { "word": "הַמָּיִם", "syllables": ["הַמָּ", "יִם"], "translation": "the waters" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 1,
+          "verse": 3,
+          "fullText": "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי אוֹר",
+          "words": [
+            { "word": "וַיֹּאמֶר", "syllables": ["וַ", "יֹּא", "מֶר"], "translation": "And said" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "יְהִי", "syllables": ["יְ", "הִי"], "translation": "Let there be" },
+            { "word": "אוֹר", "syllables": ["אוֹר"], "translation": "light" },
+            { "word": "וַיְהִי", "syllables": ["וַיְ", "הִי"], "translation": "and there was" },
+            { "word": "אוֹר", "syllables": ["אוֹר"], "translation": "light" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bereishit-12-1-3",
+      "verses": [
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 12,
+          "verse": 1,
+          "fullText": "וַיֹּאמֶר יְהוָה אֶל אַבְרָם לֶךְ לְךָ מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ",
+          "words": [
+            { "word": "וַיֹּאמֶר", "syllables": ["וַ", "יֹּא", "מֶר"], "translation": "And said" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "אַבְרָם", "syllables": ["אַבְ", "רָם"], "translation": "Abram" },
+            { "word": "לֶךְ", "syllables": ["לֶךְ"], "translation": "Go" },
+            { "word": "לְךָ", "syllables": ["לְךָ"], "translation": "for yourself" },
+            { "word": "מֵאַרְצְךָ", "syllables": ["מֵ", "אַרְ", "צְךָ"], "translation": "from your land" },
+            { "word": "וּמִמּוֹלַדְתְּךָ", "syllables": ["וּ", "מִמּוֹ", "לַדְ", "תְּךָ"], "translation": "and from your birthplace" },
+            { "word": "וּמִבֵּית", "syllables": ["וּ", "מִבֵּית"], "translation": "and from the house of" },
+            { "word": "אָבִיךָ", "syllables": ["אָ", "בִי", "ךָ"], "translation": "your father" },
+            { "word": "אֶל", "syllables": ["אֶל"], "translation": "to" },
+            { "word": "הָאָרֶץ", "syllables": ["הָ", "אָ", "רֶץ"], "translation": "the land" },
+            { "word": "אֲשֶׁר", "syllables": ["אֲ", "שֶׁר"], "translation": "that" },
+            { "word": "אַרְאֶךָּ", "syllables": ["אַרְ", "אֶ", "ךָּ"], "translation": "I will show you" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 12,
+          "verse": 2,
+          "fullText": "וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל וַאֲבָרֶכְךָ וַאֲגַדְּלָה שְׁמֶךָ וֶהְיֵה בְּרָכָה",
+          "words": [
+            { "word": "וְאֶעֶשְׂךָ", "syllables": ["וְאֶ", "עֶשְׂ", "ךָ"], "translation": "And I will make you" },
+            { "word": "לְגוֹי", "syllables": ["לְ", "גוֹי"], "translation": "into a nation" },
+            { "word": "גָּדוֹל", "syllables": ["גָּ", "דוֹל"], "translation": "great" },
+            { "word": "וַאֲבָרֶכְךָ", "syllables": ["וַאֲ", "בָ", "רֶכְ", "ךָ"], "translation": "and I will bless you" },
+            { "word": "וַאֲגַדְּלָה", "syllables": ["וַאֲ", "גַדְּ", "לָה"], "translation": "and I will make great" },
+            { "word": "שְׁמֶךָ", "syllables": ["שְׁ", "מֶ", "ךָ"], "translation": "your name" },
+            { "word": "וֶהְיֵה", "syllables": ["וֶהְ", "יֵה"], "translation": "and you shall be" },
+            { "word": "בְּרָכָה", "syllables": ["בְּ", "רָ", "כָה"], "translation": "a blessing" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 12,
+          "verse": 3,
+          "fullText": "וַאֲבָרְכָה מְבָרְכֶיךָ וּמְקַלֶּלְךָ אָאֹר וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
+          "words": [
+            { "word": "וַאֲבָרְכָה", "syllables": ["וַאֲ", "בָרְ", "כָה"], "translation": "And I will bless" },
+            { "word": "מְבָרְכֶיךָ", "syllables": ["מְבָ", "רְכֶי", "ךָ"], "translation": "those who bless you" },
+            { "word": "וּמְקַלֶּלְךָ", "syllables": ["וּמְ", "קַלֶּ", "לְךָ"], "translation": "and those who curse you" },
+            { "word": "אָאֹר", "syllables": ["אָ", "אֹר"], "translation": "I will curse" },
+            { "word": "וְנִבְרְכוּ", "syllables": ["וְנִבְ", "רְכוּ"], "translation": "and will be blessed" },
+            { "word": "בְךָ", "syllables": ["בְךָ"], "translation": "through you" },
+            { "word": "כֹּל", "syllables": ["כֹּל"], "translation": "all" },
+            { "word": "מִשְׁפְּחֹת", "syllables": ["מִשְׁ", "פְּחֹת"], "translation": "the families of" },
+            { "word": "הָאֲדָמָה", "syllables": ["הָאֲ", "דָ", "מָה"], "translation": "the earth" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bereishit-28-10-12",
+      "verses": [
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 28,
+          "verse": 10,
+          "fullText": "וַיֵּצֵא יַעֲקֹב מִבְּאֵר שָׁבַע וַיֵּלֶךְ חָרָנָה",
+          "words": [
+            { "word": "וַיֵּצֵא", "syllables": ["וַ", "יֵּ", "צֵא"], "translation": "And went out" },
+            { "word": "יַעֲקֹב", "syllables": ["יַעֲ", "קֹב"], "translation": "Jacob" },
+            { "word": "מִבְּאֵר", "syllables": ["מִבְּ", "אֵר"], "translation": "from Beer" },
+            { "word": "שָׁבַע", "syllables": ["שָׁ", "בַע"], "translation": "Sheva" },
+            { "word": "וַיֵּלֶךְ", "syllables": ["וַ", "יֵּ", "לֶךְ"], "translation": "and he went" },
+            { "word": "חָרָנָה", "syllables": ["חָ", "רָ", "נָה"], "translation": "toward Haran" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 28,
+          "verse": 11,
+          "fullText": "וַיִּפְגַּע בַּמָּקוֹם וַיָּלֶן שָׁם כִּי בָא הַשֶּׁמֶשׁ וַיִּקַּח מֵאַבְנֵי הַמָּקוֹם וַיָּשֶׂם מְרַאֲשֹׁתָיו וַיִּשְׁכַּב בַּמָּקוֹם הַהוּא",
+          "words": [
+            { "word": "וַיִּפְגַּע", "syllables": ["וַ", "יִּפְ", "גַּע"], "translation": "And he arrived at" },
+            { "word": "בַּמָּקוֹם", "syllables": ["בַּמָּ", "קוֹם"], "translation": "the place" },
+            { "word": "וַיָּלֶן", "syllables": ["וַ", "יָּ", "לֶן"], "translation": "and he stayed the night" },
+            { "word": "שָׁם", "syllables": ["שָׁם"], "translation": "there" },
+            { "word": "כִּי", "syllables": ["כִּי"], "translation": "because" },
+            { "word": "בָא", "syllables": ["בָא"], "translation": "had set" },
+            { "word": "הַשֶּׁמֶשׁ", "syllables": ["הַשֶּׁ", "מֶשׁ"], "translation": "the sun" },
+            { "word": "וַיִּקַּח", "syllables": ["וַ", "יִּ", "קַּח"], "translation": "and he took" },
+            { "word": "מֵאַבְנֵי", "syllables": ["מֵ", "אַבְ", "נֵי"], "translation": "from the stones of" },
+            { "word": "הַמָּקוֹם", "syllables": ["הַמָּ", "קוֹם"], "translation": "the place" },
+            { "word": "וַיָּשֶׂם", "syllables": ["וַ", "יָּ", "שֶׂם"], "translation": "and he placed" },
+            { "word": "מְרַאֲשֹׁתָיו", "syllables": ["מְ", "רַאֲ", "שֹׁ", "תָיו"], "translation": "under his head" },
+            { "word": "וַיִּשְׁכַּב", "syllables": ["וַ", "יִּשְׁ", "כַּב"], "translation": "and he lay down" },
+            { "word": "בַּמָּקוֹם", "syllables": ["בַּמָּ", "קוֹם"], "translation": "in the place" },
+            { "word": "הַהוּא", "syllables": ["הַ", "הוּא"], "translation": "that" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 28,
+          "verse": 12,
+          "fullText": "וַיַּחֲלֹם וְהִנֵּה סֻלָּם מֻצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמָיְמָה וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ",
+          "words": [
+            { "word": "וַיַּחֲלֹם", "syllables": ["וַ", "יַּחֲ", "לֹם"], "translation": "And he dreamed" },
+            { "word": "וְהִנֵּה", "syllables": ["וְ", "הִנֵּה"], "translation": "and behold" },
+            { "word": "סֻלָּם", "syllables": ["סֻ", "לָּם"], "translation": "a ladder" },
+            { "word": "מֻצָּב", "syllables": ["מֻ", "צָּב"], "translation": "set up" },
+            { "word": "אַרְצָה", "syllables": ["אַרְ", "צָה"], "translation": "on the earth" },
+            { "word": "וְרֹאשׁוֹ", "syllables": ["וְ", "רֹא", "שׁוֹ"], "translation": "and its top" },
+            { "word": "מַגִּיעַ", "syllables": ["מַ", "גִּי", "עַ"], "translation": "reached" },
+            { "word": "הַשָּׁמָיְמָה", "syllables": ["הַשָּׁ", "מָיְ", "מָה"], "translation": "to heaven" },
+            { "word": "וְהִנֵּה", "syllables": ["וְ", "הִנֵּה"], "translation": "and behold" },
+            { "word": "מַלְאֲכֵי", "syllables": ["מַלְ", "אֲ", "כֵי"], "translation": "angels of" },
+            { "word": "אֱלֹהִים", "syllables": ["אֱ", "לֹ", "הִים"], "translation": "God" },
+            { "word": "עֹלִים", "syllables": ["עֹ", "לִים"], "translation": "ascending" },
+            { "word": "וְיֹרְדִים", "syllables": ["וְ", "יֹרְ", "דִים"], "translation": "and descending" },
+            { "word": "בּוֹ", "syllables": ["בּוֹ"], "translation": "on it" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bereishit-18-1-3",
+      "verses": [
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 18,
+          "verse": 1,
+          "fullText": "וַיֵּרָא אֵלָיו יְהוָה בְּאֵלֹנֵי מַמְרֵא וְהוּא יֹשֵׁב פֶּתַח הָאֹהֶל כְּחֹם הַיּוֹם",
+          "words": [
+            { "word": "וַיֵּרָא", "syllables": ["וַ", "יֵּ", "רָא"], "translation": "And appeared" },
+            { "word": "אֵלָיו", "syllables": ["אֵ", "לָיו"], "translation": "to him" },
+            { "word": "יְהוָה", "syllables": ["יְ", "הוָה"], "translation": "the LORD" },
+            { "word": "בְּאֵלֹנֵי", "syllables": ["בְּ", "אֵ", "לֹ", "נֵי"], "translation": "in the oaks of" },
+            { "word": "מַמְרֵא", "syllables": ["מַמְ", "רֵא"], "translation": "Mamre" },
+            { "word": "וְהוּא", "syllables": ["וְ", "הוּא"], "translation": "and he" },
+            { "word": "יֹשֵׁב", "syllables": ["יֹ", "שֵׁב"], "translation": "was sitting" },
+            { "word": "פֶּתַח", "syllables": ["פֶּ", "תַח"], "translation": "at the entrance of" },
+            { "word": "הָאֹהֶל", "syllables": ["הָ", "אֹ", "הֶל"], "translation": "the tent" },
+            { "word": "כְּחֹם", "syllables": ["כְּ", "חֹם"], "translation": "in the heat of" },
+            { "word": "הַיּוֹם", "syllables": ["הַ", "יּוֹם"], "translation": "the day" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 18,
+          "verse": 2,
+          "fullText": "וַיִּשָּׂא עֵינָיו וַיַּרְא וְהִנֵּה שְׁלֹשָׁה אֲנָשִׁים נִצָּבִים עָלָיו וַיַּרְא וַיָּרָץ לִקְרָאתָם מִפֶּתַח הָאֹהֶל וַיִּשְׁתַּחוּ אָרְצָה",
+          "words": [
+            { "word": "וַיִּשָּׂא", "syllables": ["וַ", "יִּ", "שָּׂא"], "translation": "And he lifted" },
+            { "word": "עֵינָיו", "syllables": ["עֵי", "נָיו"], "translation": "his eyes" },
+            { "word": "וַיַּרְא", "syllables": ["וַ", "יַּרְא"], "translation": "and he saw" },
+            { "word": "וְהִנֵּה", "syllables": ["וְ", "הִנֵּה"], "translation": "and behold" },
+            { "word": "שְׁלֹשָׁה", "syllables": ["שְׁ", "לֹ", "שָׁה"], "translation": "three" },
+            { "word": "אֲנָשִׁים", "syllables": ["אֲנָ", "שִׁים"], "translation": "men" },
+            { "word": "נִצָּבִים", "syllables": ["נִצָּ", "בִים"], "translation": "standing" },
+            { "word": "עָלָיו", "syllables": ["עָ", "לָיו"], "translation": "before him" },
+            { "word": "וַיַּרְא", "syllables": ["וַ", "יַּרְא"], "translation": "and he saw" },
+            { "word": "וַיָּרָץ", "syllables": ["וַ", "יָּ", "רָץ"], "translation": "and he ran" },
+            { "word": "לִקְרָאתָם", "syllables": ["לִקְ", "רָא", "תָם"], "translation": "to meet them" },
+            { "word": "מִפֶּתַח", "syllables": ["מִ", "פֶּ", "תַח"], "translation": "from the entrance of" },
+            { "word": "הָאֹהֶל", "syllables": ["הָ", "אֹ", "הֶל"], "translation": "the tent" },
+            { "word": "וַיִּשְׁתַּחוּ", "syllables": ["וַ", "יִּשְׁ", "תַּ", "חוּ"], "translation": "and he bowed" },
+            { "word": "אָרְצָה", "syllables": ["אָרְ", "צָה"], "translation": "to the ground" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 18,
+          "verse": 3,
+          "fullText": "וַיֹּאמַר אֲדֹנָי אִם נָא מָצָאתִי חֵן בְּעֵינֶיךָ אַל נָא תַעֲבֹר מֵעַל עַבְדֶּךָ",
+          "words": [
+            { "word": "וַיֹּאמַר", "syllables": ["וַ", "יֹּא", "מַר"], "translation": "And he said" },
+            { "word": "אֲדֹנָי", "syllables": ["אֲ", "דֹ", "נָי"], "translation": "My lord" },
+            { "word": "אִם", "syllables": ["אִם"], "translation": "if" },
+            { "word": "נָא", "syllables": ["נָא"], "translation": "please" },
+            { "word": "מָצָאתִי", "syllables": ["מָ", "צָא", "תִי"], "translation": "I have found" },
+            { "word": "חֵן", "syllables": ["חֵן"], "translation": "favor" },
+            { "word": "בְּעֵינֶיךָ", "syllables": ["בְּ", "עֵי", "נֶי", "ךָ"], "translation": "in your eyes" },
+            { "word": "אַל", "syllables": ["אַל"], "translation": "do not" },
+            { "word": "נָא", "syllables": ["נָא"], "translation": "please" },
+            { "word": "תַעֲבֹר", "syllables": ["תַ", "עֲ", "בֹר"], "translation": "pass by" },
+            { "word": "מֵעַל", "syllables": ["מֵ", "עַל"], "translation": "from" },
+            { "word": "עַבְדֶּךָ", "syllables": ["עַבְ", "דֶּ", "ךָ"], "translation": "your servant" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bereishit-37-3-5",
+      "verses": [
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 37,
+          "verse": 3,
+          "fullText": "וְיִשְׂרָאֵל אָהַב אֶת יוֹסֵף מִכָּל בָּנָיו כִּי בֶן זְקֻנִים הוּא לוֹ וְעָשָׂה לוֹ כְּתֹנֶת פַּסִּים",
+          "words": [
+            { "word": "וְיִשְׂרָאֵל", "syllables": ["וְ", "יִשְׂ", "רָ", "אֵל"], "translation": "And Israel" },
+            { "word": "אָהַב", "syllables": ["אָ", "הַב"], "translation": "loved" },
+            { "word": "אֶת", "syllables": ["אֶת"], "translation": "(object marker)" },
+            { "word": "יוֹסֵף", "syllables": ["יוֹ", "סֵף"], "translation": "Joseph" },
+            { "word": "מִכָּל", "syllables": ["מִ", "כָּל"], "translation": "more than all" },
+            { "word": "בָּנָיו", "syllables": ["בָּ", "נָיו"], "translation": "his sons" },
+            { "word": "כִּי", "syllables": ["כִּי"], "translation": "because" },
+            { "word": "בֶן", "syllables": ["בֶן"], "translation": "a son of" },
+            { "word": "זְקֻנִים", "syllables": ["זְ", "קֻ", "נִים"], "translation": "old age" },
+            { "word": "הוּא", "syllables": ["הוּא"], "translation": "he was" },
+            { "word": "לוֹ", "syllables": ["לוֹ"], "translation": "to him" },
+            { "word": "וְעָשָׂה", "syllables": ["וְ", "עָ", "שָׂה"], "translation": "and he made" },
+            { "word": "לוֹ", "syllables": ["לוֹ"], "translation": "for him" },
+            { "word": "כְּתֹנֶת", "syllables": ["כְּ", "תֹ", "נֶת"], "translation": "a coat of" },
+            { "word": "פַּסִּים", "syllables": ["פַּ", "סִּים"], "translation": "many colors" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 37,
+          "verse": 4,
+          "fullText": "וַיִּרְאוּ אֶחָיו כִּי אֹתוֹ אָהַב אֲבִיהֶם מִכָּל אֶחָיו וַיִּשְׂנְאוּ אֹתוֹ וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלֹם",
+          "words": [
+            { "word": "וַיִּרְאוּ", "syllables": ["וַ", "יִּרְ", "אוּ"], "translation": "And saw" },
+            { "word": "אֶחָיו", "syllables": ["אֶ", "חָיו"], "translation": "his brothers" },
+            { "word": "כִּי", "syllables": ["כִּי"], "translation": "that" },
+            { "word": "אֹתוֹ", "syllables": ["אֹ", "תוֹ"], "translation": "him" },
+            { "word": "אָהַב", "syllables": ["אָ", "הַב"], "translation": "loved" },
+            { "word": "אֲבִיהֶם", "syllables": ["אֲ", "בִי", "הֶם"], "translation": "their father" },
+            { "word": "מִכָּל", "syllables": ["מִ", "כָּל"], "translation": "more than all" },
+            { "word": "אֶחָיו", "syllables": ["אֶ", "חָיו"], "translation": "his brothers" },
+            { "word": "וַיִּשְׂנְאוּ", "syllables": ["וַ", "יִּשְׂ", "נְ", "אוּ"], "translation": "and they hated" },
+            { "word": "אֹתוֹ", "syllables": ["אֹ", "תוֹ"], "translation": "him" },
+            { "word": "וְלֹא", "syllables": ["וְ", "לֹא"], "translation": "and could not" },
+            { "word": "יָכְלוּ", "syllables": ["יָכְ", "לוּ"], "translation": "they were able" },
+            { "word": "דַּבְּרוֹ", "syllables": ["דַּ", "בְּ", "רוֹ"], "translation": "to speak to him" },
+            { "word": "לְשָׁלֹם", "syllables": ["לְ", "שָׁ", "לֹם"], "translation": "peacefully" }
+          ]
+        },
+        {
+          "book": "בראשית",
+          "bookEn": "Genesis",
+          "chapter": 37,
+          "verse": 5,
+          "fullText": "וַיַּחֲלֹם יוֹסֵף חֲלוֹם וַיַּגֵּד לְאֶחָיו וַיּוֹסִפוּ עוֹד שְׂנֹא אֹתוֹ",
+          "words": [
+            { "word": "וַיַּחֲלֹם", "syllables": ["וַ", "יַּחֲ", "לֹם"], "translation": "And dreamed" },
+            { "word": "יוֹסֵף", "syllables": ["יוֹ", "סֵף"], "translation": "Joseph" },
+            { "word": "חֲלוֹם", "syllables": ["חֲ", "לוֹם"], "translation": "a dream" },
+            { "word": "וַיַּגֵּד", "syllables": ["וַ", "יַּ", "גֵּד"], "translation": "and he told" },
+            { "word": "לְאֶחָיו", "syllables": ["לְ", "אֶ", "חָיו"], "translation": "his brothers" },
+            { "word": "וַיּוֹסִפוּ", "syllables": ["וַ", "יּוֹ", "סִ", "פוּ"], "translation": "and they continued" },
+            { "word": "עוֹד", "syllables": ["עוֹד"], "translation": "even more" },
+            { "word": "שְׂנֹא", "syllables": ["שְׂ", "נֹא"], "translation": "to hate" },
+            { "word": "אֹתוֹ", "syllables": ["אֹ", "תוֹ"], "translation": "him" }
+          ]
+        }
+      ]
+    }
+  ]
+}
