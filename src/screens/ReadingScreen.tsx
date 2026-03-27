@@ -20,7 +20,6 @@ export function ReadingScreen() {
     interimTranscript,
     start: startMic,
     stop: stopMic,
-    reset: resetMic,
   } = useSpeechRecognition();
 
   const [phase, setPhase] = useState<Phase>('preview');
